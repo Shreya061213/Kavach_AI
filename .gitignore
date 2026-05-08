@@ -4,7 +4,7 @@ node_modules/
 out/
 build/
 dist/
-# .env* (Allowed as per user request)
+.env*
 *.log
 backend/.venv/
 frontend/node_modules/

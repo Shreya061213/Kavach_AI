@@ -30,8 +30,7 @@ yarn-debug.log*
 yarn-error.log*
 .pnpm-debug.log*
 
-# .env files (uncommented to allow pushing as requested)
-# .env*
+.env*
 
 # vercel
 .vercel

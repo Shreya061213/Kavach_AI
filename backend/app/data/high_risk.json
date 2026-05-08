@@ -1,0 +1,66 @@
+{
+  "keywords": [
+    "otp", "share otp", "send otp", "verify otp", "enter otp", "otp required",
+    "account blocked", "account suspended", "bank account frozen", "account will be closed",
+    "arrested", "arrest", "fir", "cyber crime", "police action", "legal action",
+    "rbi", "trai", "income tax", "aadhaar blocked", "sim blocked",
+    "transfer money", "send money", "upi payment", "pay now", "payment required",
+    "last chance", "immediate action", "act now", "expire today", "24 hours",
+    "safe account", "secure account", "rbi safe account", "government account",
+    "do not tell anyone", "do not inform family", "keep confidential", "secret",
+    "your aadhaar", "link aadhaar", "aadhaar verification", "pan blocked",
+    "court notice", "warrant issued", "summons", "legal proceedings"
+  ],
+  "scam_phrases": [
+    "your bank account is blocked",
+    "share your otp immediately",
+    "send otp to unblock",
+    "transfer to rbi safe account",
+    "you will be arrested",
+    "an fir has been filed",
+    "do not tell your family",
+    "your sim will be disconnected",
+    "pay or face arrest",
+    "your aadhaar has been misused",
+    "call from cyber crime cell",
+    "government verification required",
+    "your account will be permanently closed",
+    "urgent action required or face penalty"
+  ],
+  "fraud_intents": [
+    "financial extortion",
+    "otp theft",
+    "identity theft",
+    "digital arrest",
+    "banking fraud",
+    "government impersonation"
+  ],
+  "urgency_patterns": [
+    "immediately", "right now", "within 2 hours", "in 30 minutes", "no time left",
+    "last warning", "final notice", "urgent", "emergency", "critical", "do it now"
+  ],
+  "banking_scam_phrases": [
+    "kyc update required", "kyc expired", "update kyc immediately",
+    "bank account will be deactivated", "netbanking blocked",
+    "debit card blocked", "credit card fraud detected"
+  ],
+  "otp_phrases": [
+    "share your otp", "send otp", "tell me otp", "read otp", "enter otp",
+    "otp verification", "confirm with otp", "authenticate with otp"
+  ],
+  "impersonation_phrases": [
+    "i am calling from rbi", "i am from sbi", "i am a police officer",
+    "calling from trai", "income tax department", "enforcement directorate",
+    "cybercrime cell inspector", "government official", "cbdt officer"
+  ],
+  "weights": {
+    "otp_request": 40,
+    "urgency": 20,
+    "account_blocked": 35,
+    "click_link": 30,
+    "payment_request": 50,
+    "arrest_threat": 45,
+    "impersonation": 35,
+    "isolation_tactic": 40
+  }
+}

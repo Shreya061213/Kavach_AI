@@ -1,0 +1,42 @@
+# AI Services Dockerfile with GPU support
+FROM nvidia/cuda:12.2-runtime-ubuntu22.04
+
+# Install Python and system dependencies
+RUN apt-get update && apt-get install -y \
+    python3.11 \
+    python3.11-pip \
+    python3.11-dev \
+    git \
+    ffmpeg \
+    libsndfile1 \
+    && rm -rf /var/lib/apt/lists/*
+
+# Set Python 3.11 as default
+RUN ln -s /usr/bin/python3.11 /usr/bin/python
+
+# Create app directory
+WORKDIR /app
+
+# Copy requirements first for better caching
+COPY requirements/base.txt requirements/base.txt
+COPY requirements/ai-services.txt requirements/ai-services.txt
+
+# Install Python dependencies
+RUN pip install --no-cache-dir -r requirements/base.txt
+RUN pip install --no-cache-dir -r requirements/ai-services.txt
+
+# Copy source code
+COPY app/ app/
+
+# Create models directory
+RUN mkdir -p /app/models
+
+# Expose port
+EXPOSE 8001
+
+# Health check
+HEALTHCHECK --interval=30s --timeout=10s --start-period=60s --retries=3 \
+    CMD python -c "import torch; print('GPU available:', torch.cuda.is_available())" || exit 1
+
+# Start AI services
+CMD ["python", "-m", "uvicorn", "app.ai_services.main:app", "--host", "0.0.0.0", "--port", "8001", "--workers", "2"]

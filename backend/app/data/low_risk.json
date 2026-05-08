@@ -1,0 +1,42 @@
+{
+  "keywords": [
+    "please verify", "kindly confirm", "update your profile",
+    "account review", "routine check", "survey", "feedback required",
+    "promotional offer", "discount available", "special deal",
+    "delivery pending", "package on hold", "courier failed",
+    "appointment reminder", "schedule callback", "missed call"
+  ],
+  "scam_phrases": [
+    "please verify your mobile number",
+    "update your email address in our records",
+    "you have a pending delivery",
+    "complete our survey to win a gift",
+    "we have a special offer for you",
+    "your subscription is about to expire"
+  ],
+  "fraud_intents": [
+    "data harvesting",
+    "fake delivery",
+    "subscription scam",
+    "survey fraud"
+  ],
+  "urgency_patterns": [
+    "please respond", "kindly reply", "at your earliest convenience",
+    "don't miss out", "before it expires"
+  ],
+  "banking_scam_phrases": [
+    "we need to verify your account",
+    "routine account maintenance"
+  ],
+  "otp_phrases": [],
+  "impersonation_phrases": [
+    "from the customer service team", "your service provider",
+    "third party verification"
+  ],
+  "weights": {
+    "data_harvest": 10,
+    "fake_delivery": 15,
+    "survey_scam": 10,
+    "subscription": 10
+  }
+}

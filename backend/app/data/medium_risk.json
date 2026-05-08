@@ -1,0 +1,58 @@
+{
+  "keywords": [
+    "click the link", "verify your account", "confirm your details",
+    "suspicious activity", "unusual login", "unauthorized access",
+    "limited time offer", "offer expires", "act fast", "hurry",
+    "claim your prize", "you have won", "lucky winner", "selected for reward",
+    "loan approved", "quick loan", "instant loan", "pre-approved",
+    "call back immediately", "callback required", "return our call",
+    "update your information", "re-verify", "confirm identity",
+    "investment opportunity", "guaranteed returns", "double your money",
+    "refund processing", "tax refund", "cashback pending"
+  ],
+  "scam_phrases": [
+    "click on this link to verify",
+    "your account shows suspicious activity",
+    "you have been selected for a reward",
+    "claim your cashback now",
+    "your loan has been approved click here",
+    "limited time investment opportunity",
+    "guaranteed high returns on investment",
+    "update your kyc by clicking this link",
+    "we detected unusual login to your account",
+    "confirm your details to continue"
+  ],
+  "fraud_intents": [
+    "phishing",
+    "lottery scam",
+    "loan scam",
+    "investment fraud",
+    "fake refund",
+    "credential harvesting"
+  ],
+  "urgency_patterns": [
+    "limited time", "offer expires soon", "only today", "act before midnight",
+    "hurry up", "don't delay", "respond quickly", "time sensitive"
+  ],
+  "banking_scam_phrases": [
+    "your card will be blocked", "unusual transaction detected",
+    "login from new device", "verify your upi id",
+    "upi pin required", "update your atm pin"
+  ],
+  "otp_phrases": [
+    "we'll send an otp", "verify with otp", "otp has been sent"
+  ],
+  "impersonation_phrases": [
+    "calling from amazon", "from flipkart support", "paytm customer care",
+    "google pay team", "phonepe support", "irctc help desk",
+    "from your bank's fraud department"
+  ],
+  "weights": {
+    "suspicious_link": 25,
+    "urgency": 15,
+    "prize_claim": 20,
+    "fake_loan": 25,
+    "investment_fraud": 30,
+    "phishing_link": 30
+  }
+}

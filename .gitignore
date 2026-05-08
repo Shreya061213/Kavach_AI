@@ -1,0 +1,17 @@
+# Root .gitignore for ShieldSense
+node_modules/
+.next/
+out/
+build/
+dist/
+# .env* (Allowed as per user request)
+*.log
+backend/.venv/
+frontend/node_modules/
+web/node_modules/
+web/.next/
+.DS_Store
+*.pem
+.vercel
+*.tsbuildinfo
+next-env.d.ts
